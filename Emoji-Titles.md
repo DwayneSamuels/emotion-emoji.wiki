@@ -1,1 +1,24 @@
-Welcome to the emotion-emoji wiki!
+Welcome to the Emotion-Emoji Wiki!
+
+Let's get straight to how to classifying your emojis and getting their emotional values.
+
+This is how the JSON is structured
+```
+"U+1F600": {
+        "name": "grinning face",
+        "category": "face_smiling",
+        "happiness": "0.8",
+        "joy": "0.2",
+        "love": "0.0",
+        "surprise": "0.0",
+        "anger": "0.0",
+        "disgust": "0.0",
+        "confusion": "0.0",
+        "boredom": "0,0",
+        "disappointment": "0.0",
+        "worry": "0.0",
+        "sadness": "0.0",
+        "fear": "0.0",
+        "neutral": "0.0"
+    }
+```
