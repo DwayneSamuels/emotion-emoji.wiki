@@ -22,3 +22,5 @@ This is how the JSON is structured
         "neutral": "0.0"
     }
 ```
+```U+1F600``` This is the unicode name of the emoji
+name:
